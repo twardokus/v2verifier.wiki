@@ -19,9 +19,11 @@ The V2Verifier documentation project will:
 * Create contributing guidelines to help contributors new to GitHub to help them be able to use our testbed or contribute to it.
 * Incorporate feedback from testbed users (instructors, students, and researchers) and the wider V2V security community.
 * Work with the release team to update the documentation on the V2Verifier site (to be launched), and to create a process for keeping the documentation in sync with the update testbed going forward.
+
 Work that is out-of-scope for this project:
 * This project will not create any GitHub tutorials; instead, the cheat sheet will link to existing material that is relevant and helpful.
 * This project will not expect any coding for the V2Verifier testbed itself.
+
 We currently do not have a strong technical writing candidate for this project, and we estimate that this work will take four months to complete. The V2Verifier faculty advisor has committed to supporting the project along with some support by Open@RIT as well.
 
 ### Measuring your project’s success
