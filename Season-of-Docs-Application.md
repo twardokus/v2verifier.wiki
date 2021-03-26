@@ -46,10 +46,13 @@ We would consider the project successful if,  a year after publication of the ne
 | Logo and template design                                             | 200.00  | 6400.00       | Design work to create branding, logos, templates for the documentation site |
 | Launch a website (hosted by RIT)                                     | 800.00  | 7200.00       |                                                                             |
 | Volunteer stipends                                                   | 500.00  | 7700.00       | 1 volunteer stipend                                                         |
-| Project t-shirts (6 t-shirts)                                        | 150.00  | ????          |                                                                             |
+| Project t-shirts (6 t-shirts)                                        | 150.00  | 7850.00       |                                                                             |
+| V2Verifier laptop stickers/decal magnets (20)                        | 200     | 8050.00       |                                                                             |
 |                                                                      |         |               |                                                                             |
-| TOTAL                                                                |         | 8600.00       |                                                                             |
+| TOTAL                                                                |         | 8050.00       |                                                                             |
 
 ## Additional information
 
-_More information to go here._
+We have not worked with technical writers before and have not developed documentation either (other than basic README files and simple installation guides). Having said that, Open@RIT employs several experienced writers as well as open source community consultants which can help mentor the technical writer in areas that are not related to the technical aspects of V2Verifier. 
+
+We have not taken part in Google Summer of Code or a similar program. However, Open@RIT had students ([here](https://github.com/FOSSRIT/Open-Video-chat)) in the past who took part in [Google Summer of Code](https://g.co/gsoc). We are going to collaborate with combination with Open@RIT over the summer to develop additional community resources over 2021.
