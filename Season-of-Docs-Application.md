@@ -1,11 +1,19 @@
-# Enhance V2Verifier User and Contributor Guides - V2Verifier
-## About your organization
+# Enhance V2Verifier User and Contributor Guides
+
+## About Us
+
 V2Verifier (current version 1.1, first released in April 2020) is an MIT-licensed project for developing an affordable testbed for vehicle-to-vehicle (V2V) communications security, in which vehicles are expected to securely talk with one another over the air to coordinate their movements and prevent collisions. Specifically, this project develops the software component of a software-defined radio (SDR) testbed, where each SDR represents or emulates a vehicle, and features the first open-source implementation of IEEE 1609.2 standard for V2V security along with IEEE 1609.3 (Wireless Access in Vehicular Environments -- WAVE) protocol stack. Widespread use of V2V promises prevention of up to 600,000 collisions, 270,000 injuries, and thousands of deaths annually in the U.S. However, the lack of accessible and affordable testbeds for evaluating V2V security protocols in realistic wireless environments (not to mention on actual roads) remains an obstacle to rigorous security assessment and large-scale V2V deployment. In fact, even commercial evaluation kits have only recently begun to implement V2V security protocols, and no open-source implementations are known to be available. We fill this gap by developing an entirely open-source and affordable testbed -- V2Verifier. It initially came to existence through limited funding support from the National Security Agency (NSA) for capacity building and has been growing since then.
-Our initial contributors have been the students/instructors and researchers in Rochester Institute of Technology (RIT), but our network of contributors has recently grown after interested researchers from University of Waterloo identified and subsequently joined V2Verfier project and in combination with Open@RIT we are developing additional community resources over 2021.. This testbed has been already used for teaching purposes in RIT, and is also used to successfully detect at least one vulnerability in V2V communications with regard to trustworthiness of the V2V messages (published in IEEE ICC’21 conference and then secured a demo slot in INFOCOM’21 WORKSHOPs). It is critical to authenticate incoming V2V messages; otherwise, a decisive action (e.g., swerving) might be taken based on a forged message, leading to a collision or another unsafe outcome. As we aim at developing an affordable testbed, the potential contributors are researchers who do not have access to expensive V2V roads and equipment but would like to test and verify their solutions. Likewise, the auto makers who want to test their new designs first before deploying them on their vehicles would be potential future contributors (or users). The testbed can be used for teaching and training purposes too and instructors and students will be its future users. A high-quality contributor and user guide can help expand the users of this testbed, for both research and education. After all, V2V technology cannot be considered safe or reliable enough to unleash its benefits on roadways until significant safety concerns have been addressed.
-## About your project
-### Your project’s problem
+
+Our initial contributors have been the students/instructors and researchers in Rochester Institute of Technology (RIT), but our network of contributors has recently grown after interested researchers from University of Waterloo identified and subsequently joined V2Verifier project and in combination with [Open@RIT](https://www.rit.edu/research/open) we are developing additional community resources over 2021. This testbed has been already used for teaching purposes in RIT, and is also used to successfully detect at least one vulnerability in V2V communications with regard to trustworthiness of the V2V messages (published in IEEE ICC’21 conference and then secured a demo slot in INFOCOM’21 Workshops). It is critical to authenticate incoming V2V messages; otherwise, a decisive action (e.g., swerving) might be taken based on a forged message, leading to a collision or another unsafe outcome. As we aim at developing an affordable testbed, the potential contributors are researchers who do not have access to expensive V2V roads and equipment but would like to test and verify their solutions. Likewise, the automakers who want to test their new designs first before deploying them on their vehicles would be potential future contributors (or users). The testbed can be used for teaching and training purposes too and instructors and students will be its future users. A high-quality contributor and user guide can help expand the users of this testbed, for both research and education. After all, V2V technology cannot be considered safe or reliable enough to unleash its benefits on roadways until significant safety concerns have been addressed.
+
+## Our project
+
+### Problem
+
 We currently have limited, basic documentation for V2Verifier, that includes basic instructions on how to install the testbed and how to run a simple example. However, different types of potential collaborators and users, namely, researchers, instructors, students, and auto makers, will want user guides and documentation customized for their needs and objectives. They need clear and complete installation instructions with hints on how to fix possible issues, a description of the testbed architecture and its dependencies, and instructions on how to contribute for their particular use cases.  Unfortunately, we currently do not have technical writers in our team, or funding to bring such writers onboard, to first expand the documentation and then customize it as per different types of potential users and contributors. As this is our first documentation project, we are going to leverage Open@RIT to help plan and develop a more comprehensive strategy for our documentation but lack technical writers to help execute and complete it.. The process also assumes that contributors are already familiar with GitHub, although many of our users are not professional developers.
-### Your project’s scope
+
+### Scope
+
 The V2Verifier documentation project will:
 * Audit the existing documentation, identify the gaps in it, and create documentation for the main target users or contributor types.
 * Create contributing guidelines to help contributors new to GitHub to help them be able to use our testbed or contribute to it.
@@ -15,7 +23,9 @@ Work that is out-of-scope for this project:
 * This project will not create any GitHub tutorials; instead, the cheat sheet will link to existing material that is relevant and helpful.
 * This project will not expect any coding for the V2Verifier testbed itself.
 We currently do not have a strong technical writing candidate for this project, and we estimate that this work will take four months to complete. The V2Verifier faculty advisor has committed to supporting the project along with some support by Open@RIT as well.
+
 ### Measuring your project’s success
+
 We believe that this improved documentation will result in more pull and push requests from new contributors and users. We will track two metrics (number of push requests and number of pull requests from new contributors) monthly after the documentation is published. We will also track the number of contributors who have made more than two contributions overall and the number of mentions/citations in research or white papers, starting semi-annually after the documentation is published.
 
 We are working with Open@RIT who will be leveraging [Grimoire Lab](https://chaoss.github.io/grimoirelab/) to collect and analyze the following metrics.
@@ -25,7 +35,9 @@ We would consider the project successful if,  a year after publication of the ne
 * The number of new contributors increases by 50% per each category (researchers and instructors/students)
 * The number of contributors who have made >2 contributions increases by 10%
 * The number of citations in every semi-annual period increases by 1 
+
 ## Project budget
+
 | Budget item                                                          | Amount  | Running Total | Notes/justifications                                                        |   |
 |----------------------------------------------------------------------|---------|---------------|-----------------------------------------------------------------------------|---|
 | Technical writer audit, update, test, and publish new documentation  | 6200.00 | 6200.00       |                                                                             |   |
@@ -35,5 +47,7 @@ We would consider the project successful if,  a year after publication of the ne
 | Project t-shirts (6 t-shirts)                                        | 150.00  | ????          |                                                                             |   |
 |                                                                      |         |               |                                                                             |   |
 | TOTAL                                                                |         | 8600.00       |                                                                             |   |
+
 ## Additional information
+
 _More information to go here._
