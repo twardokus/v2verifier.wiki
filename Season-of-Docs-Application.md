@@ -38,15 +38,15 @@ We would consider the project successful if,  a year after publication of the ne
 
 ## Project budget
 
-| Budget item                                                          | Amount  | Running Total | Notes/justifications                                                        |   |
-|----------------------------------------------------------------------|---------|---------------|-----------------------------------------------------------------------------|---|
-| Technical writer audit, update, test, and publish new documentation  | 6200.00 | 6200.00       |                                                                             |   |
-| Logo and template design                                             | 200.00  | 6400.00       | Design work to create branding, logos, templates for the documentation site |   |
-| Launch a website (hosted by RIT)                                     | 800.00  | 7200.00       |                                                                             |   |
-| Volunteer stipends                                                   | 500.00  | 7700.00       | 1 volunteer stipend                                                         |   |
-| Project t-shirts (6 t-shirts)                                        | 150.00  | ????          |                                                                             |   |
-|                                                                      |         |               |                                                                             |   |
-| TOTAL                                                                |         | 8600.00       |                                                                             |   |
+| Budget item                                                          | Amount  | Running Total | Notes/justifications                                                        |
+|----------------------------------------------------------------------|---------|---------------|-----------------------------------------------------------------------------|
+| Technical writer audit, update, test, and publish new documentation  | 6200.00 | 6200.00       |                                                                             |
+| Logo and template design                                             | 200.00  | 6400.00       | Design work to create branding, logos, templates for the documentation site |
+| Launch a website (hosted by RIT)                                     | 800.00  | 7200.00       |                                                                             |
+| Volunteer stipends                                                   | 500.00  | 7700.00       | 1 volunteer stipend                                                         |
+| Project t-shirts (6 t-shirts)                                        | 150.00  | ????          |                                                                             |
+|                                                                      |         |               |                                                                             |
+| TOTAL                                                                |         | 8600.00       |                                                                             |
 
 ## Additional information
 
