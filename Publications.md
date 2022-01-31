@@ -14,4 +14,6 @@ If you use our V2Verifier testbed or any of its components in your work, please 
 
 ## Further Publications
 
+[Geoff Twardokus](https://scholar.google.com/citations?user=wyf6p9QAAAAJ&hl=en&oi=ao) and [Hanif Rahbari](http://rahbari.csec.rit.edu/), "**Vehicle-to-Nothing? Securing C-V2X Against Protocol-Aware DoS Attacks,**" accepted to appear in the _IEEE International Conference on Computer Communications (INFOCOM 2022)_, Virtual Conference, May 2022.
+
 [Geoff Twardokus](https://scholar.google.com/citations?user=wyf6p9QAAAAJ&hl=en&oi=ao) and [Hanif Rahbari](http://rahbari.csec.rit.edu/), "**Evaluating V2V Security on an SDR Testbed**," _IEEE International Workshop on Computer and Networking Experimental Research using Testbeds (CNERT) in conjunction with IEEE INFOCOM 2021_, Virtual Conference, May 2021, doi: 10.1109/INFOCOMWKSHPS51825.2021.9484435. [[PDF](http://rahbari.csec.rit.edu/papers/V2Verifier_Demo_CNERT2021.pdf)]
